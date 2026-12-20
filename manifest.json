@@ -1,0 +1,10 @@
+{
+  "name": "English Cards — Year Course",
+  "short_name": "English Cards",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121417",
+  "theme_color": "#121417",
+  "orientation": "portrait"
+}
